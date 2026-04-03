@@ -1,4 +1,4 @@
-import 'package:catalog_lab/catalog_screen.dart';
+import 'package:catalog_lab/catalog.dart';
 import 'package:flutter/material.dart';
 
 void main() {

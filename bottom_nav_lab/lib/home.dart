@@ -1,4 +1,4 @@
-import 'package:bottom_nav_lab/details_screen.dart';
+import 'package:bottom_nav_lab/details.dart';
 import 'package:flutter/material.dart';
 
 class HomeScreen extends StatelessWidget {

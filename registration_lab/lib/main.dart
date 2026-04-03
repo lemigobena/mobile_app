@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:registration_lab/registration_screen.dart';
+import 'package:registration_lab/registration.dart';
 
 void main() {
   runApp(const RegistrationApp());

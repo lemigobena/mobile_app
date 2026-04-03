@@ -1,6 +1,6 @@
-import 'package:bottom_nav_lab/favorite_screen.dart';
-import 'package:bottom_nav_lab/home_screen.dart';
-import 'package:bottom_nav_lab/profile_screen.dart';
+import 'package:bottom_nav_lab/favorite.dart';
+import 'package:bottom_nav_lab/home.dart';
+import 'package:bottom_nav_lab/profile.dart';
 import 'package:flutter/material.dart';
 
 class MainScreen extends StatefulWidget {

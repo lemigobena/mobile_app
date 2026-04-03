@@ -1,4 +1,4 @@
-import 'package:exe_app/profile_screen.dart';
+import 'package:exe_app/profile.dart';
 import 'package:flutter/material.dart';
 
 void main() {

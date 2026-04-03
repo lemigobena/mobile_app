@@ -1,4 +1,4 @@
-import 'package:bottom_nav_lab/main_screen.dart';
+import 'package:bottom_nav_lab/prime.dart';
 import 'package:flutter/material.dart';
 
 void main() {
