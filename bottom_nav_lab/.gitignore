@@ -1,19 +1,4 @@
-# Binary / compiled files
-*.exe
-*.dll
-*.so
-*.dylib
-*.bin
-*.o
-*.out
-*.a
-*.class
-
-# App packages
-*.apk
-*.aab
-*.ipa
-
+# Aggressive Ignore List for Demo/Lab Projects
 # Miscellaneous
 *.class
 *.log
@@ -34,28 +19,75 @@ migrate_working_dir/
 *.iws
 .idea/
 
-# The .vscode folder contains launch configuration and tasks you configure in
-# VS Code which you may wish to be included in version control, so this line
-# is commented out by default.
-#.vscode/
+# VS Code
+.vscode/
 
 # Flutter/Dart/Pub related
 **/doc/api/
-**/ios/Flutter/.last_build_id
 .dart_tool/
+.flutter-plugins
 .flutter-plugins-dependencies
+.metadata
+.packages
 .pub-cache/
 .pub/
 /build/
 /coverage/
+pubspec.lock
 
-# Symbolication related
-app.*.symbols
+# Android-specific ignores
+/android/
+**/android/.gradle/
+**/android/local.properties
+**/android/**/generated/
+**/android/*/debug/
+**/android/*/profile/
+**/android/*/release/
 
-# Obfuscation related
-app.*.map.json
+# iOS-specific ignores
+/ios/
+**/ios/Flutter/.last_build_id
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/Flutter/ephemeral/
+**/ios/.generated/
+**/ios/Pods/
+**/ios/Podfile.lock
+**/ios/.symlinks/
 
-# Android Studio will place build artifacts here
-/android/app/debug
-/android/app/profile
-/android/app/release
+# Desktop-specific ignores
+/linux/
+/macos/
+/windows/
+
+# Generated code
+*.g.dart
+*.freezed.dart
+*.mocks.dart
+*.gr.dart
+
+# Secrets
+.env
+
+# Image Ignores
+# Ignore all image files
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.bmp
+*.tiff
+*.ico
+*.svg
+
+# But do not ignore them in Screenshots folders
+!**/Screenshots/*.png
+!**/Screenshots/*.jpg
+!**/Screenshots/*.jpeg
+!**/Screenshots/*.gif
+!**/Screenshots/*.webp
+!**/Screenshots/*.bmp
+!**/Screenshots/*.tiff
+!**/Screenshots/*.ico
+!**/Screenshots/*.svg

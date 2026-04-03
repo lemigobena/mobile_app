@@ -1,0 +1,93 @@
+# Aggressive Ignore List for Demo/Lab Projects
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# VS Code
+.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.metadata
+.packages
+.pub-cache/
+.pub/
+/build/
+/coverage/
+pubspec.lock
+
+# Android-specific ignores
+/android/
+**/android/.gradle/
+**/android/local.properties
+**/android/**/generated/
+**/android/*/debug/
+**/android/*/profile/
+**/android/*/release/
+
+# iOS-specific ignores
+/ios/
+**/ios/Flutter/.last_build_id
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/Flutter/ephemeral/
+**/ios/.generated/
+**/ios/Pods/
+**/ios/Podfile.lock
+**/ios/.symlinks/
+
+# Desktop-specific ignores
+/linux/
+/macos/
+/windows/
+
+# Generated code
+*.g.dart
+*.freezed.dart
+*.mocks.dart
+*.gr.dart
+
+# Secrets
+.env
+
+# Image Ignores
+# Ignore all image files
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.bmp
+*.tiff
+*.ico
+*.svg
+
+# But do not ignore them in Screenshots folders
+!**/Screenshots/*.png
+!**/Screenshots/*.jpg
+!**/Screenshots/*.jpeg
+!**/Screenshots/*.gif
+!**/Screenshots/*.webp
+!**/Screenshots/*.bmp
+!**/Screenshots/*.tiff
+!**/Screenshots/*.ico
+!**/Screenshots/*.svg
